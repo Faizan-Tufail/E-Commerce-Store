@@ -1,0 +1,180 @@
+.newsletter{
+    width: 60%;
+    height: 60vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    margin-top: 5rem;
+    padding: 0px 140px;
+    margin-bottom: 140px;
+    background: linear-gradient(180deg, rgb(186, 187, 177), rgb(245, 243, 243) 60%);
+    gap: 30px;
+}
+
+.newsletter h1{
+    color: black;
+    font-size: 40px;
+    font-weight: 600;
+}
+
+.newsletter p{
+    color: rgb(50, 51, 51);
+    font-size: 20px;
+}
+
+.newsletter div{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #e9e2e2;
+    width: 700px;
+    height: 60px;
+    border-radius: 18px;
+    border-radius: 3rem;
+    border: 1px solid rgb(238, 230, 221);
+}
+
+.newsletter input{
+    width: 500px;
+    margin-left: 30px;
+    border: none;
+    outline: none;
+    color: #616161;
+    font-family: Poppins;
+    background: none;
+    font-size: 16px;
+    padding: 1%;
+}
+
+.newsletter button{
+    width: 170px;
+    height: 60px;
+    border-radius: 80px;
+    background-color: rgb(0, 0, 0);
+    border: none;
+    color: white;
+    font-size: 18px;
+    font-weight: 400;
+    cursor: pointer;
+}
+
+
+
+@media(max-width:1280px){
+    .newsletter{
+        padding: 0px 80px;
+        margin-bottom: 120px;
+        gap: 25px;
+        height: 55vh;
+    }
+    .newsletter h1{
+        font-size: 34px;
+    }
+    .newsletter div{
+        width: 600px;
+        height: 55px;
+    }
+
+    .newsletter input{
+        width: 400px;
+    }
+
+    .newsletter button{
+        width: 150px;
+        height: 55px;
+    }
+}
+
+@media(max-width:1024px){
+    .newsletter{
+        height: 45vh;
+        padding: 0px 60px;
+        margin-bottom: 60px;
+    }
+
+    .newsletter h1{
+        font-size: 30px;
+    }
+
+    .newsletter p{
+        font-size: 18px;
+    }
+    .newsletter div{
+        width: 500px;
+        height: 50px;
+    }
+
+    .newsletter input{
+        width: 370px;
+        font-size: 15px;
+    }
+
+    .newsletter button{
+        width: 140px;
+        font-size: 16px;
+        height: 50px;
+    }
+}
+
+@media(max-width:800px){
+    .newsletter{
+        height: 35vh;
+        margin-bottom: 60px;
+        gap: 14px;
+    }
+
+    .newsletter h1{
+        font-size: 20px;
+    }
+
+    .newsletter p{
+        font-size: 13px;
+    }
+    .newsletter div{
+        width: 360px;
+        height: 40px;
+    }
+
+    .newsletter input{
+        width: 200px;
+        font-size: 11px;
+    }
+
+    .newsletter button{
+        width: 130px;
+        height: 40px;
+        font-size: 13px;
+    }
+}
+
+@media(max-width:500px){
+    .newsletter{
+        height: 25vh;
+        width: 100%;
+        padding: 0;
+        gap: 15px;
+    }
+
+    .newsletter h1{
+        font-size: 16px;
+    }
+
+    .newsletter p{
+        font-size: 13px;
+        max-width: 200px;
+        text-align: center;
+    }
+    .newsletter div{
+        width: 300px;
+    }
+
+    .newsletter input{
+        width: 250px;
+    }
+
+    .newsletter button{
+        font-size: 12px;
+    }
+}
